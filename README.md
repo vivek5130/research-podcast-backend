@@ -2,6 +2,7 @@
 
 A generic daily scheduler API (`schedulers` → `scheduler_runs`) with a **podcast** scheduler type: it researches a topic every day and delivers an audio briefing made with Gnani.ai TTS.
 
+- **Start here:** [docs/SYSTEM_GUIDE.md](docs/SYSTEM_GUIDE.md): the whole system explained in plain words, then in depth (flows, worker, AI agent, TTS, guardrails, evaluation, DB schema, config, interview cheat sheet)
 - How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md)
 - curl walkthrough: [docs/TESTING.md](docs/TESTING.md)
 - Guardrails (LangChain `PIIMiddleware` + a blocked-terms middleware) and per-episode evaluation metrics, dashboard insights and the offline eval scorecard (`python scripts/eval_topics.py`): [How it works §7d](docs/HOW_IT_WORKS.md#7d-guardrails-and-evaluation)
